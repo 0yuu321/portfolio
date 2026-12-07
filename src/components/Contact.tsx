@@ -17,7 +17,7 @@ export function Contact() {
       <div className="container contact-inner">
         <div className="section-heading">
           <p className="section-kicker">Contact</p>
-          <h2>CONTACT</h2>
+          <h2>連絡先</h2>
         </div>
 
         <div className="contact-grid">

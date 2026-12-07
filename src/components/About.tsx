@@ -108,7 +108,7 @@ export function About() {
         <div id="skills" className="skills-section">
           <div className="section-heading compact">
             <p className="section-kicker">Skills</p>
-            <h2>SKILLS</h2>
+            <h2>使用技術</h2>
           </div>
 
           <div className="skill-grid" aria-label="スキル一覧">

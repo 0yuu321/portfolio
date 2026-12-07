@@ -8,6 +8,8 @@ const works = [
       "単純に問題を解くだけではなく、ゲーム要素や復習機能を取り入れることで、飽きずに継続して学習できるアプリを目指しました。",
     role: "",
     technologies: ["React", "TypeScript", "LocalStorage"],
+    technologyReason:
+      "アプリに必要な機能や、これまで学校で学んできた技術を考慮し、TypeScriptを採用しました。",
     features: ["四択クイズ", "FEオセロ", "復習箱", "解説・メモ機能", "学習状況管理"],
     effort:
       "学習を継続するには、問題を解くだけでなく楽しさも必要だと考え、クイズとゲームを組み合わせました。また、問題の解説を自分で編集したり、用語の覚え方を追加したりできる機能を設け、自分に合った学習ができるように工夫しました。",
@@ -43,6 +45,8 @@ const works = [
       "保育園で行われているシフト作成業務の負担を軽減し、職員の希望を考慮したシフト作成を支援することを目的としています。",
     role: "保育園へのヒアリング / 要件定義 / 画面設計 / 開発サポート",
     technologies: ["Google Apps Script", "HTML", "CSS", "Google Spreadsheet", "GitHub"],
+    technologyReason:
+      "Googleアカウントによるログインや、Googleスプレッドシートとの連携を考慮し、Google Apps Scriptを採用しました。",
     features: [],
     effort:
       "実際に利用する保育園へのヒアリングを行い、現場の要望や課題を整理した上で、必要な機能や画面構成を検討しました。",
@@ -77,7 +81,7 @@ export function Works() {
       <div className="container">
         <div className="section-heading">
           <p className="section-kicker">Works</p>
-          <h2>WORKS</h2>
+          <h2>制作物</h2>
         </div>
 
         <div className="works-list">
@@ -133,6 +137,10 @@ export function Works() {
                         </span>
                       ))}
                     </div>
+                  </div>
+                  <div>
+                    <h4>技術選定の理由</h4>
+                    <p>{work.technologyReason}</p>
                   </div>
                   <div>
                     <h4>工夫した点</h4>
